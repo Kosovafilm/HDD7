@@ -70,18 +70,17 @@ QKK Shorts SCREENERS\Blerta Zeqiri FILMAT\KTHIMI 2012 sundance FINAL.mov
 QKK Shorts SCREENERS\Blerta Zeqiri FILMAT\Le hamster.mpg
 QKK Shorts SCREENERS\Blerta Zeqiri FILMAT\LGBT_Stigma_FINAL.mp4
 QKK Shorts SCREENERS\Blerta Zeqiri FILMAT\Lista BlertaZeqiriFILMAT.txt
+
 QKK Shorts SCREENERS\Shok\Shok Vimeo.mp4
 
 QKK Shorts SCREENERS\Shok
-
 QKK Shorts SCREENERS\BALCONY_25fps_EngSt.mp4
-
 QKK Shorts SCREENERS\FENCE_H264_StereoLTRT_ENG_28052019.mov
-
 QKK Shorts SCREENERS\in_between_(screener_programmers) (1080p).mp4
-
 QKK Shorts SCREENERS\Kosova Dogs QKK - maXimus 720 p.mp4
-
 QKK Shorts SCREENERS\pa_vend_(displaced)_(screener_programmers) (1080p).mp4
-
 QKK Shorts SCREENERS\Si qeni n'rrush.mp4
+QKK Shorts SCREENERS\Ajo
+QKK Shorts SCREENERS\WindowsXP.avi
+
+
