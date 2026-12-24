@@ -4,6 +4,7 @@ QKK DCP
 	QKK DCP\Bloom DCP
 	QKK DCP\Bota jone DCP
 	QKK DCP\EHO_DCP
+	QKK DCP\HANA
 	QKK DCP\Hana e re_DCP
 	QKK DCP\HEROI DCP premiere 1
 	QKK DCP\Heshtja e sirenave_DCP
